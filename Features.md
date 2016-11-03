@@ -7,4 +7,4 @@ ProxyParty comes with the following features included:
 * Party chat (only party members can view and participate) + a party chat toggle
 * Click text to prepare commands
 * Sub-command system with automatic argument and party membership checks
-* Logging of most actions to console
+* Logging of all actions to the console
