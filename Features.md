@@ -8,3 +8,6 @@ ProxyParty comes with the following features included:
 * Click text to prepare commands
 * Sub-command system with automatic argument and party membership checks
 * Logging of all actions to the console
+
+### Commands
+![In-Game Screenshot of Subcommands](http://i.imgur.com/n9sQKFr.png)
