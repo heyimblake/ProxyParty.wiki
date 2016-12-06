@@ -11,3 +11,4 @@
 
 ## Where is the configuration file?
 * The path of the config file, from the plugins directory, should be `ProxyParty/config.yml`.
+* If you need a fresh config file, delete the file and restart your server. Or you can copy and paste the default file found [HERE](https://github.com/heyimblake/ProxyParty/blob/master/src/main/resources/config.yml).
