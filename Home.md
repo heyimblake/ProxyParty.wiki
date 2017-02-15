@@ -5,4 +5,4 @@ ProxyParty is a "party" plugin made for [Bungeecord](https://github.com/SpigotMC
 
 Additional features like a chat exclusive to members of the party are also included, with more being developed.
 
-**Use the sidebar, to the left, to find more information!**
+**Use the sidebar, to the right, to find more information!**
